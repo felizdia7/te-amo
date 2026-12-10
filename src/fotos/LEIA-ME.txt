@@ -1,0 +1,5 @@
+Coloque aqui as fotos da galeria (jpg, png ou webp).
+A ordem segue o nome do arquivo e a legenda vem do nome, sem o numero:
+  01-churros-do-ze.jpg  ->  "Churros do ze"
+  02-parque-do-japao.jpg -> "Parque do japao"
+Depois rode npm run build (ou deixe o npm run dev aberto) que elas aparecem sozinhas.
